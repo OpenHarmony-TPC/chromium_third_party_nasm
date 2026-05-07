@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "Netwide Assembler",
+        "License": "BSD-2-Clause",
+        "License File": "LICENSE",
+        "Version Number": "af5eeeb054bebadfbb79c7bcd100a95e2ad4525f",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/chromium/deps/nasm.git@af5eeeb054bebadfbb79c7bcd100a95e2ad4525f",
+        "Description": "第三方软件nasm，x86/x86-64汇编语言编译器"
+    }
+]
